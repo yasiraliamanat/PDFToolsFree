@@ -16,15 +16,25 @@ const LEGAL_SLUGS = new Set<string>([
   'disclaimer',
 ]);
 
+function resolveCurrentRoute(): string {
+  const pathname = window.location.pathname.replace(/\/+$/, '');
+  if (pathname && pathname !== '/') {
+    return pathname;
+  }
+  const hashSlug = window.location.hash.replace(/^#\/?/, '').trim();
+  if (hashSlug && (TOOL_BY_SLUG[hashSlug] || LEGAL_SLUGS.has(hashSlug))) {
+    return `/${hashSlug}`;
+  }
+  return '/';
+}
+
 function normalizePath(pathname: string): string {
   const cleaned = pathname.replace(/\/+$/, '');
   return cleaned === '' ? '/' : cleaned;
 }
 
 export default function App() {
-  const [currentPath, setCurrentPath] = useState<string>(() =>
-    normalizePath(window.location.pathname)
-  );
+  const [currentPath, setCurrentPath] = useState<string>(() => resolveCurrentRoute());
   const [language, setLanguage] = useState<LanguageCode>(() => {
     const saved = localStorage.getItem('pdftoolsfree_lang') as LanguageCode | null;
     if (saved && TRANSLATIONS[saved]) return saved;
@@ -40,11 +50,15 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    const onPopState = () => {
-      setCurrentPath(normalizePath(window.location.pathname));
+    const onRouteChange = () => {
+      setCurrentPath(resolveCurrentRoute());
     };
-    window.addEventListener('popstate', onPopState);
-    return () => window.removeEventListener('popstate', onPopState);
+    window.addEventListener('popstate', onRouteChange);
+    window.addEventListener('hashchange', onRouteChange);
+    return () => {
+      window.removeEventListener('popstate', onRouteChange);
+      window.removeEventListener('hashchange', onRouteChange);
+    };
   }, []);
 
   const handleLanguageChange = (lang: LanguageCode) => {
