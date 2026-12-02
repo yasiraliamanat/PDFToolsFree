@@ -45,6 +45,15 @@ export const Footer: React.FC<FooterProps> = ({ t, onNavigate }) => {
             <p className="text-xs text-slate-500">
               {t.privacyGuarantee}
             </p>
+            <p className="text-xs text-slate-500">
+              Contact:{' '}
+              <a
+                href="mailto:contact@pdftoolsfreeusa.netlify.app"
+                className="text-blue-600 hover:underline"
+              >
+                contact@pdftoolsfreeusa.netlify.app
+              </a>
+            </p>
           </div>
 
           <div className="space-y-2.5">

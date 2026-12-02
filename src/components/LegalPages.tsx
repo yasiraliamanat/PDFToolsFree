@@ -104,7 +104,7 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
         {slug === 'about-us' && (
           <div className="space-y-4 text-sm sm:text-base">
             <p>
-              <strong>PDFToolsFree</strong> was built with a straightforward mission: give students, small business owners, remote teams, and everyday users in the United States and around the globe instant access to 25 essential PDF and image tools without paywalls, forced subscriptions, or intrusive watermarks.
+              Welcome to <strong>PDFToolsFree</strong> (<strong>pdftoolsfreeusa.netlify.app</strong>). We built this platform with a straightforward mission: give students, small business owners, remote teams, and everyday users in the United States and around the globe instant access to 25 essential PDF and image tools without paywalls, forced subscriptions, or intrusive watermarks.
             </p>
             <h2 className="text-lg font-bold text-slate-900 pt-2">
               Fast Browser-First Architecture (Up to 50 MB)
@@ -118,15 +118,28 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
             <p>
               Our suite covers four core workflows: converting Word, Excel, PowerPoint, JPG, PNG, WebP, HTML, and Text files to PDF; extracting Word, Excel, PowerPoint, JPG, PNG, and Text from PDFs; editing PDFs via Merge, Split, Compress, Rotate, Delete Pages, Unlock, and Protect; and optimizing images with Compress, Resize, PNG to JPG, and JPG to PNG.
             </p>
+            <h2 className="text-lg font-bold text-slate-900 pt-2">
+              Our Commitment to Free Access & Accuracy
+            </h2>
+            <p>
+              Every tool on PDFToolsFree is 100% free to use with zero registration barriers. Have suggestions or need assistance? Reach out anytime at{' '}
+              <a
+                href="mailto:contact@pdftoolsfreeusa.netlify.app"
+                className="text-blue-600 font-medium hover:underline"
+              >
+                contact@pdftoolsfreeusa.netlify.app
+              </a>
+              .
+            </p>
           </div>
         )}
 
         {slug === 'contact-us' && (
           <div className="space-y-6 text-sm sm:text-base">
             <p>
-              Have a question about one of our 25 PDF or image tools, want to report a formatting issue, or need to reach us regarding advertising and partnerships? Send us a note below or email{' '}
-              <a href="mailto:support@pdftoolsfree.com" className="text-blue-600 font-medium hover:underline">
-                support@pdftoolsfree.com
+              Have a question about one of our 25 PDF or image tools, want to report a formatting issue, or need to reach us regarding advertising and partnerships? Send us a note below or email us directly at{' '}
+              <a href="mailto:contact@pdftoolsfreeusa.netlify.app" className="text-blue-600 font-medium hover:underline">
+                contact@pdftoolsfreeusa.netlify.app
               </a>
               .
             </p>
@@ -199,7 +212,12 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
 
             <div className="pt-4 border-t border-slate-200 flex items-center gap-2 text-xs text-slate-500">
               <Mail className="w-4 h-4 text-blue-600" aria-hidden="true" />
-              <span>General & AdSense Inquiries: support@pdftoolsfree.com</span>
+              <span>
+                General, Support & AdSense Inquiries:{' '}
+                <a href="mailto:contact@pdftoolsfreeusa.netlify.app" className="text-blue-600 hover:underline">
+                  contact@pdftoolsfreeusa.netlify.app
+                </a>
+              </span>
             </div>
           </div>
         )}
@@ -207,7 +225,7 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
         {slug === 'privacy-policy' && (
           <div className="space-y-4 text-sm sm:text-base">
             <p>
-              At <strong>PDFToolsFree</strong>, protecting visitor privacy is foundational to how our tools operate. This Privacy Policy explains what information is collected, how files are processed, and how third-party advertising partners such as Google AdSense use cookies.
+              At <strong>PDFToolsFree</strong> (accessible from <strong>https://pdftoolsfreeusa.netlify.app</strong>), protecting visitor privacy is foundational to how our tools operate. This Privacy Policy explains what information is collected, how files are processed, and how third-party advertising partners such as Google AdSense use cookies.
             </p>
             <h2 className="text-lg font-bold text-slate-900 pt-2">
               1. Local File Processing & Zero File Retention
@@ -219,7 +237,7 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
               2. Google AdSense & DoubleClick DART Cookies
             </h2>
             <p>
-              We display advertisements served by Google AdSense to keep PDFToolsFree 100% free for everyone. Google, as a third-party vendor, uses cookies (including the DoubleClick DART cookie) to serve ads based on your prior visits to this website or other websites on the internet. Users may opt out of personalized advertising by visiting Google Ads Settings.
+              We may display advertisements served by Google AdSense to keep PDFToolsFree 100% free for everyone. Google, as a third-party vendor, uses cookies (including the DoubleClick DART cookie) to serve ads based on your prior visits to this website or other websites on the internet. Users may opt out of personalized advertising by visiting Google Ads Settings (https://adssettings.google.com) or www.aboutads.info.
             </p>
             <h2 className="text-lg font-bold text-slate-900 pt-2">
               3. Log Files & Essential Preferences
@@ -228,10 +246,20 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
               Like standard websites, our hosting infrastructure may record non-personally-identifiable server logs (browser type, timestamp, referring page, and anonymized region) to maintain uptime and prevent abuse. Your selected UI language preference may be remembered locally in your browser.
             </p>
             <h2 className="text-lg font-bold text-slate-900 pt-2">
-              4. US State Privacy Rights (CCPA / CPRA)
+              4. US State Privacy Rights (CCPA / CPRA) & GDPR
             </h2>
             <p>
-              California and US residents have the right to know what personal data is collected and to request deletion. Because PDFToolsFree requires no account creation and does not store uploaded documents, we hold no personal document archive on your behalf. Contact support@pdftoolsfree.com for any privacy questions.
+              California, US, and EEA residents have the right to know what personal data is collected and to request deletion or opt out of data sharing. Because PDFToolsFree requires no account creation and does not store uploaded documents, we hold no personal document archive on your behalf. Contact{' '}
+              <a href="mailto:contact@pdftoolsfreeusa.netlify.app" className="text-blue-600 font-medium hover:underline">
+                contact@pdftoolsfreeusa.netlify.app
+              </a>{' '}
+              for any privacy questions.
+            </p>
+            <h2 className="text-lg font-bold text-slate-900 pt-2">
+              5. Consent & Policy Updates
+            </h2>
+            <p>
+              By using our website, you hereby consent to our Privacy Policy and agree to its terms. Any updates to this policy will be posted prominently on this page.
             </p>
           </div>
         )}
