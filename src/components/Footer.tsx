@@ -72,7 +72,7 @@ export const Footer: React.FC<FooterProps> = ({ t, onNavigate }) => {
 
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>© {new Date().getFullYear()} PDFToolsFree. All rights reserved. Built for fast browser productivity.</p>
-          <p>Supports files up to 200 MB · Free PDF Converter · United States & Worldwide</p>
+          <p>Supports files up to 50 MB · Free PDF Converter · United States & Worldwide</p>
         </div>
       </div>
     </footer>

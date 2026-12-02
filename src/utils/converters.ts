@@ -35,6 +35,8 @@ export interface ConversionResult {
 
 type ProgressCallback = (percent: number, message: string) => void;
 
+const yieldToMain = () => new Promise<void>((resolve) => setTimeout(resolve, 0));
+
 function loadImageElement(file: File): Promise<HTMLImageElement> {
   return new Promise((resolve, reject) => {
     const url = URL.createObjectURL(file);
@@ -119,6 +121,7 @@ async function imagesToPdf(files: File[], onProgress: ProgressCallback): Promise
   for (let i = 0; i < files.length; i++) {
     const file = files[i];
     onProgress(Math.round(((i + 0.5) / files.length) * 85), `Embedding image ${i + 1} of ${files.length}...`);
+    await yieldToMain();
 
     const img = await loadImageElement(file);
     const canvas = document.createElement('canvas');
@@ -174,6 +177,11 @@ async function wordToPdf(file: File, onProgress: ProgressCallback): Promise<Blob
         blocks.push({ text, fontSize: 13, bold: true, spacingAfter: 6 });
       } else if (tag === 'li') {
         blocks.push({ text: `• ${text}`, fontSize: 11, spacingAfter: 4 });
+      } else if (tag === 'tr') {
+        const cells = Array.from(el.querySelectorAll('th, td'))
+          .map((c) => (c.textContent || '').trim())
+          .filter(Boolean);
+        blocks.push({ text: cells.length ? cells.join('  |  ') : text, fontSize: 10, spacingAfter: 4 });
       } else {
         blocks.push({ text, fontSize: 11, spacingAfter: 7 });
       }
@@ -380,6 +388,7 @@ async function extractLinesFromPdf(
 
   for (let p = 1; p <= pdf.numPages; p++) {
     onProgress(15 + Math.round((p / pdf.numPages) * 65), `Reading page ${p} of ${pdf.numPages}...`);
+    await yieldToMain();
     const page = await pdf.getPage(p);
     const content = await page.getTextContent();
 
@@ -488,6 +497,7 @@ async function pdfToPowerpoint(file: File, onProgress: ProgressCallback): Promis
 
   for (let p = 1; p <= pdf.numPages; p++) {
     onProgress(15 + Math.round((p / pdf.numPages) * 70), `Rendering slide ${p} of ${pdf.numPages}...`);
+    await yieldToMain();
     const page = await pdf.getPage(p);
     const viewport = page.getViewport({ scale: 1.5 });
 
@@ -537,6 +547,7 @@ async function pdfToImages(
   const zip = new JSZip();
   for (let p = 1; p <= pdf.numPages; p++) {
     onProgress(10 + Math.round((p / pdf.numPages) * 80), `Rendering page ${p} of ${pdf.numPages}...`);
+    await yieldToMain();
     const page = await pdf.getPage(p);
     const viewport = page.getViewport({ scale: 1.8 });
     const canvas = document.createElement('canvas');
@@ -577,6 +588,7 @@ async function mergePdfs(files: File[], onProgress: ProgressCallback): Promise<B
 
   for (let i = 0; i < files.length; i++) {
     onProgress(Math.round(((i + 0.5) / files.length) * 85), `Merging file ${i + 1} of ${files.length}...`);
+    await yieldToMain();
     const bytes = await files[i].arrayBuffer();
     const src = await PDFDocument.load(bytes, { ignoreEncryption: true });
     const copied = await merged.copyPages(src, src.getPageIndices());
@@ -598,7 +610,10 @@ async function splitPdf(
   const src = await PDFDocument.load(bytes, { ignoreEncryption: true });
   const totalPages = src.getPageCount();
 
-  if (options.splitMode === 'range' && options.pageRanges?.trim()) {
+  if (options.splitMode === 'range') {
+    if (!options.pageRanges?.trim()) {
+      throw new Error(`Please enter page numbers to extract (1-${totalPages}), e.g. "1-3, 5".`);
+    }
     const pages = parsePageRanges(options.pageRanges, totalPages);
     if (pages.length === 0) {
       throw new Error(`Please enter valid page numbers between 1 and ${totalPages}.`);
@@ -616,6 +631,7 @@ async function splitPdf(
   const zip = new JSZip();
   for (let i = 0; i < totalPages; i++) {
     onProgress(25 + Math.round((i / totalPages) * 65), `Splitting page ${i + 1} of ${totalPages}...`);
+    await yieldToMain();
     const single = await PDFDocument.create();
     const [copied] = await single.copyPages(src, [i]);
     single.addPage(copied);
@@ -648,6 +664,7 @@ async function compressPdf(
 
   for (let p = 1; p <= pdf.numPages; p++) {
     onProgress(15 + Math.round((p / pdf.numPages) * 75), `Compressing page ${p} of ${pdf.numPages}...`);
+    await yieldToMain();
     const page = await pdf.getPage(p);
     const origViewport = page.getViewport({ scale: 1.0 });
     const renderViewport = page.getViewport({ scale });
@@ -745,6 +762,7 @@ async function unlockPdf(file: File, options: ConversionOptions, onProgress: Pro
   const outDoc = await PDFDocument.create();
   for (let p = 1; p <= pdf.numPages; p++) {
     onProgress(15 + Math.round((p / pdf.numPages) * 75), `Decrypting page ${p} of ${pdf.numPages}...`);
+    await yieldToMain();
     const page = await pdf.getPage(p);
     const origViewport = page.getViewport({ scale: 1.0 });
     const renderViewport = page.getViewport({ scale: 1.8 });
@@ -792,6 +810,7 @@ async function protectPdf(file: File, options: ConversionOptions, onProgress: Pr
 
   for (let p = 1; p <= pdf.numPages; p++) {
     onProgress(15 + Math.round((p / pdf.numPages) * 75), `Encrypting page ${p} of ${pdf.numPages}...`);
+    await yieldToMain();
     const page = await pdf.getPage(p);
     const origVp = page.getViewport({ scale: 1.0 });
     const renderVp = page.getViewport({ scale: 1.6 });
@@ -843,7 +862,10 @@ async function processImageTool(
   const ctx = canvas.getContext('2d');
   if (!ctx) throw new Error('Canvas unavailable.');
 
-  if (toolId === 'png-to-jpg' || (toolId === 'compress-image' && file.type === 'image/jpeg')) {
+  const isPngCompress = toolId === 'compress-image' && file.type === 'image/png';
+  const compressMime = file.type === 'image/webp' || isPngCompress ? 'image/webp' : 'image/jpeg';
+
+  if (toolId === 'png-to-jpg' || (toolId === 'compress-image' && compressMime === 'image/jpeg')) {
     ctx.fillStyle = '#FFFFFF';
     ctx.fillRect(0, 0, targetW, targetH);
   }
@@ -870,9 +892,8 @@ async function processImageTool(
 
   // compress-image
   const quality = options.imageQuality ?? 0.72;
-  const mime = file.type === 'image/webp' ? 'image/webp' : 'image/jpeg';
-  const ext = mime === 'image/webp' ? 'webp' : 'jpg';
-  const blob = await canvasToBlob(canvas, mime, quality);
+  const ext = compressMime === 'image/webp' ? 'webp' : 'jpg';
+  const blob = await canvasToBlob(canvas, compressMime, quality);
   return {
     blob,
     ext,

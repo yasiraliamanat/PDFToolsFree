@@ -87,7 +87,7 @@ export default function App() {
       applySeoMetadata({
         title: 'PDFToolsFree – Free PDF Converter, Merge, Split & Compress Online',
         description:
-          'Free online PDF converter with 25 tools. Convert PDF to Word free, compress PDF online, merge PDF free, and edit images up to 200 MB.',
+          'Free online PDF converter with 25 tools. Convert PDF to Word free, compress PDF online, merge PDF free, and edit images up to 50 MB.',
         keywords: [
           ...TRENDING_KEYWORDS,
           'pdf tools free',

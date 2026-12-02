@@ -1,4 +1,4 @@
-export const MAX_FILE_SIZE_BYTES = 200 * 1024 * 1024; // 200 MB
+export const MAX_FILE_SIZE_BYTES = 50 * 1024 * 1024; // 50 MB
 
 export function formatBytes(bytes: number, decimals = 2): string {
   if (bytes === 0) return '0 B';

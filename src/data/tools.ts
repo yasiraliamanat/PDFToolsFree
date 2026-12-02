@@ -75,21 +75,21 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Word to PDF Converter – Free Online Tool',
     seoTitle: 'Word to PDF Converter Free Online | PDFToolsFree',
     metaDescription:
-      'Convert Word to PDF free online in seconds. Turn DOCX and DOC documents into clean PDFs up to 200 MB with PDFToolsFree.',
+      'Convert Word to PDF free online in seconds. Turn DOCX and DOC documents into clean PDFs up to 50 MB with PDFToolsFree.',
     keywords: ['word to pdf', 'docx to pdf', 'free pdf converter', 'pdf to word free', 'compress pdf online', 'merge pdf free'],
     acceptAttr: '.docx,.doc,.rtf',
     acceptedLabels: ['DOCX', 'DOC', 'RTF'],
     multiple: false,
     outputLabel: 'PDF',
     howToSteps: [
-      'Upload your Microsoft Word (.docx or .doc) file up to 200 MB.',
+      'Upload your Microsoft Word (.docx or .doc) file up to 50 MB.',
       'Click Convert to PDF to format headings, paragraphs, and tables locally.',
       'Download your ready-to-share PDF document immediately.',
     ],
     faqs: [
       {
-        question: 'Can I convert large Word documents up to 200 MB?',
-        answer: 'Yes, PDFToolsFree processes documents directly in your browser and supports Word files up to 200 MB.',
+        question: 'Can I convert large Word documents up to 50 MB?',
+        answer: 'Yes, PDFToolsFree processes documents directly in your browser and supports Word files up to 50 MB.',
       },
       {
         question: 'Is this Word to PDF free pdf converter safe for private files?',
@@ -110,7 +110,7 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Excel to PDF Converter – Free Spreadsheet to PDF',
     seoTitle: 'Excel to PDF Free Online Converter | PDFToolsFree',
     metaDescription:
-      'Convert Excel XLSX, XLS, and CSV sheets to PDF online for free. Fast spreadsheet layout up to 200 MB on PDFToolsFree.',
+      'Convert Excel XLSX, XLS, and CSV sheets to PDF online for free. Fast spreadsheet layout up to 50 MB on PDFToolsFree.',
     keywords: ['excel to pdf', 'xlsx to pdf', 'free pdf converter', 'csv to pdf', 'compress pdf online', 'merge pdf free'],
     acceptAttr: '.xlsx,.xls,.csv',
     acceptedLabels: ['XLSX', 'XLS', 'CSV'],
@@ -124,7 +124,7 @@ export const TOOLS: ToolDefinition[] = [
     faqs: [
       {
         question: 'Which spreadsheet formats are supported?',
-        answer: 'You can convert XLSX, XLS, and CSV files up to 200 MB into multi-page PDF documents.',
+        answer: 'You can convert XLSX, XLS, and CSV files up to 50 MB into multi-page PDF documents.',
       },
       {
         question: 'Will wide spreadsheets fit cleanly on the page?',
@@ -145,14 +145,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'PowerPoint to PDF Converter – Free Online Tool',
     seoTitle: 'PowerPoint to PDF Free Converter | PDFToolsFree',
     metaDescription:
-      'Convert PPTX and PPT presentations to PDF online free. Create portable slide decks up to 200 MB quickly with PDFToolsFree.',
+      'Convert PPTX and PPT presentations to PDF online free. Create portable slide decks up to 50 MB quickly with PDFToolsFree.',
     keywords: ['powerpoint to pdf', 'pptx to pdf', 'free pdf converter', 'pdf to word free', 'merge pdf free'],
     acceptAttr: '.pptx,.ppt',
     acceptedLabels: ['PPTX', 'PPT'],
     multiple: false,
     outputLabel: 'PDF',
     howToSteps: [
-      'Upload your PowerPoint (.pptx or .ppt) presentation up to 200 MB.',
+      'Upload your PowerPoint (.pptx or .ppt) presentation up to 50 MB.',
       'Click Convert to PDF to extract slides into clean widescreen PDF pages.',
       'Save your presentation PDF for easy sharing across any device.',
     ],
@@ -162,8 +162,8 @@ export const TOOLS: ToolDefinition[] = [
         answer: 'Our converter parses slide XML structures inside your PPTX file and builds crisp 16:9 widescreen PDF pages.',
       },
       {
-        question: 'Can I convert presentations up to 200 MB?',
-        answer: 'Yes, our browser engine handles large slide decks up to 200 MB without upload delays.',
+        question: 'Can I convert presentations up to 50 MB?',
+        answer: 'Yes, our browser engine handles large slide decks up to 50 MB without upload delays.',
       },
       {
         question: 'Will recipients need PowerPoint to view the output?',
@@ -180,14 +180,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'JPG to PDF Converter – Free Online Image to PDF',
     seoTitle: 'JPG to PDF Free Online Converter | PDFToolsFree',
     metaDescription:
-      'Convert JPG and JPEG photos to PDF free online. Combine multiple images into one PDF up to 200 MB using PDFToolsFree.',
+      'Convert JPG and JPEG photos to PDF free online. Combine multiple images into one PDF up to 50 MB using PDFToolsFree.',
     keywords: ['jpg to pdf', 'jpeg to pdf', 'free pdf converter', 'merge pdf free', 'compress pdf online'],
     acceptAttr: '.jpg,.jpeg,image/jpeg',
     acceptedLabels: ['JPG', 'JPEG'],
     multiple: true,
     outputLabel: 'PDF',
     howToSteps: [
-      'Select one or multiple JPG/JPEG images up to 200 MB total.',
+      'Select one or multiple JPG/JPEG images up to 50 MB total.',
       'Choose page orientation or margin settings if needed and click Convert.',
       'Download your multi-page PDF document immediately.',
     ],
@@ -215,14 +215,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'PNG to PDF Converter – Free Online Tool',
     seoTitle: 'PNG to PDF Free Online Converter | PDFToolsFree',
     metaDescription:
-      'Convert PNG images and screenshots to PDF free online. Fast multi-image PNG to PDF tool up to 200 MB at PDFToolsFree.',
+      'Convert PNG images and screenshots to PDF free online. Fast multi-image PNG to PDF tool up to 50 MB at PDFToolsFree.',
     keywords: ['png to pdf', 'free pdf converter', 'image to pdf', 'merge pdf free', 'compress pdf online'],
     acceptAttr: '.png,image/png',
     acceptedLabels: ['PNG'],
     multiple: true,
     outputLabel: 'PDF',
     howToSteps: [
-      'Drop one or several PNG screenshots or graphics up to 200 MB.',
+      'Drop one or several PNG screenshots or graphics up to 50 MB.',
       'Click Convert to PDF to embed each PNG cleanly onto a page.',
       'Download your finished PDF file instantly.',
     ],
@@ -250,14 +250,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'WebP to PDF Converter – Free Online Tool',
     seoTitle: 'WebP to PDF Free Online Converter | PDFToolsFree',
     metaDescription:
-      'Convert WebP images to PDF free online in seconds. Combine WebP files up to 200 MB into crisp PDFs with PDFToolsFree.',
+      'Convert WebP images to PDF free online in seconds. Combine WebP files up to 50 MB into crisp PDFs with PDFToolsFree.',
     keywords: ['webp to pdf', 'free pdf converter', 'convert webp', 'compress pdf online', 'merge pdf free'],
     acceptAttr: '.webp,image/webp',
     acceptedLabels: ['WEBP'],
     multiple: true,
     outputLabel: 'PDF',
     howToSteps: [
-      'Upload one or more .webp images up to 200 MB.',
+      'Upload one or more .webp images up to 50 MB.',
       'Click Convert to PDF to decode and package them into PDF pages.',
       'Download your universal PDF document.',
     ],
@@ -272,7 +272,7 @@ export const TOOLS: ToolDefinition[] = [
       },
       {
         question: 'What is the maximum upload limit?',
-        answer: 'You can convert WebP files up to 200 MB completely free.',
+        answer: 'You can convert WebP files up to 50 MB completely free.',
       },
     ],
   },
@@ -285,14 +285,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'HTML to PDF Converter – Free Web Page to PDF',
     seoTitle: 'HTML to PDF Free Online Converter | PDFToolsFree',
     metaDescription:
-      'Convert HTML files into clean PDF documents free online. Preserve headings, lists, and text up to 200 MB with PDFToolsFree.',
+      'Convert HTML files into clean PDF documents free online. Preserve headings, lists, and text up to 50 MB with PDFToolsFree.',
     keywords: ['html to pdf', 'webpage to pdf', 'free pdf converter', 'pdf to word free', 'compress pdf online'],
     acceptAttr: '.html,.htm,text/html',
     acceptedLabels: ['HTML', 'HTM'],
     multiple: false,
     outputLabel: 'PDF',
     howToSteps: [
-      'Upload your .html or .htm file up to 200 MB.',
+      'Upload your .html or .htm file up to 50 MB.',
       'Click Convert to PDF to render structured markup into clean pages.',
       'Download the generated PDF document.',
     ],
@@ -320,14 +320,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Text to PDF Converter – Free Online TXT to PDF',
     seoTitle: 'Text to PDF Free Online Converter | PDFToolsFree',
     metaDescription:
-      'Convert TXT and Markdown text files to PDF free online. Clean typography and automatic pagination up to 200 MB.',
+      'Convert TXT and Markdown text files to PDF free online. Clean typography and automatic pagination up to 50 MB.',
     keywords: ['text to pdf', 'txt to pdf', 'free pdf converter', 'merge pdf free', 'compress pdf online'],
     acceptAttr: '.txt,.md,.log,.csv,text/plain',
     acceptedLabels: ['TXT', 'MD', 'LOG'],
     multiple: false,
     outputLabel: 'PDF',
     howToSteps: [
-      'Upload your .txt or .md text file up to 200 MB.',
+      'Upload your .txt or .md text file up to 50 MB.',
       'Click Convert to PDF to wrap lines and paginate cleanly.',
       'Download your formatted PDF file right away.',
     ],
@@ -357,14 +357,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'PDF to Word Free – Online PDF to DOCX Converter',
     seoTitle: 'PDF to Word Free Online Converter (DOCX) | PDFToolsFree',
     metaDescription:
-      'Convert PDF to Word free online without email. Extract text into editable DOCX files up to 200 MB with PDFToolsFree.',
+      'Convert PDF to Word free online without email. Extract text into editable DOCX files up to 50 MB with PDFToolsFree.',
     keywords: ['pdf to word free', 'pdf to docx', 'free pdf converter', 'compress pdf online', 'merge pdf free'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'DOCX',
     howToSteps: [
-      'Upload the PDF file you want to edit (up to 200 MB).',
+      'Upload the PDF file you want to edit (up to 50 MB).',
       'Click Convert to Word to extract paragraphs and headings into DOCX format.',
       'Download your editable Word (.docx) document immediately.',
     ],
@@ -379,7 +379,7 @@ export const TOOLS: ToolDefinition[] = [
       },
       {
         question: 'What is the maximum PDF size for PDF to Word?',
-        answer: 'You can convert PDF files up to 200 MB for free.',
+        answer: 'You can convert PDF files up to 50 MB for free.',
       },
     ],
   },
@@ -392,14 +392,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'PDF to Excel Free – Convert PDF to XLSX Spreadsheet',
     seoTitle: 'PDF to Excel Free Online Converter (XLSX) | PDFToolsFree',
     metaDescription:
-      'Convert PDF tables and text to Excel XLSX spreadsheets free online. Supports PDFs up to 200 MB at PDFToolsFree.',
+      'Convert PDF tables and text to Excel XLSX spreadsheets free online. Supports PDFs up to 50 MB at PDFToolsFree.',
     keywords: ['pdf to excel', 'pdf to xlsx', 'free pdf converter', 'pdf to word free', 'compress pdf online'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'XLSX',
     howToSteps: [
-      'Select your PDF containing tables, invoices, or reports up to 200 MB.',
+      'Select your PDF containing tables, invoices, or reports up to 50 MB.',
       'Click Convert to Excel to map positional rows and columns into cells.',
       'Download your editable .xlsx workbook.',
     ],
@@ -414,7 +414,7 @@ export const TOOLS: ToolDefinition[] = [
       },
       {
         question: 'Is there any limit on pages?',
-        answer: 'All pages in your PDF (up to 200 MB file size) are extracted into structured rows.',
+        answer: 'All pages in your PDF (up to 50 MB file size) are extracted into structured rows.',
       },
     ],
   },
@@ -427,14 +427,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'PDF to PowerPoint Free – Convert PDF to PPTX Slides',
     seoTitle: 'PDF to PowerPoint Free Converter (PPTX) | PDFToolsFree',
     metaDescription:
-      'Convert PDF pages to editable PowerPoint PPTX presentations free online. Fast browser conversion up to 200 MB.',
+      'Convert PDF pages to editable PowerPoint PPTX presentations free online. Fast browser conversion up to 50 MB.',
     keywords: ['pdf to powerpoint', 'pdf to pptx', 'free pdf converter', 'pdf to word free', 'merge pdf free'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'PPTX',
     howToSteps: [
-      'Upload your PDF document up to 200 MB.',
+      'Upload your PDF document up to 50 MB.',
       'Click Convert to PowerPoint to turn each page into a widescreen slide.',
       'Download the ready-to-present .pptx file.',
     ],
@@ -449,7 +449,7 @@ export const TOOLS: ToolDefinition[] = [
       },
       {
         question: 'How big can my PDF be?',
-        answer: 'PDFToolsFree supports PDF uploads up to 200 MB.',
+        answer: 'PDFToolsFree supports PDF uploads up to 50 MB.',
       },
     ],
   },
@@ -462,14 +462,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'PDF to JPG Converter – Free High-Quality PDF Images',
     seoTitle: 'PDF to JPG Free Online Converter | PDFToolsFree',
     metaDescription:
-      'Convert PDF to JPG images free online in high quality. Download single JPGs or a ZIP archive up to 200 MB on PDFToolsFree.',
+      'Convert PDF to JPG images free online in high quality. Download single JPGs or a ZIP archive up to 50 MB on PDFToolsFree.',
     keywords: ['pdf to jpg', 'pdf to image', 'free pdf converter', 'compress pdf online', 'pdf to word free'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'JPG / ZIP',
     howToSteps: [
-      'Choose a PDF file up to 200 MB.',
+      'Choose a PDF file up to 50 MB.',
       'Click Convert to JPG to render each page at sharp 2x resolution.',
       'Download your JPG image (or ZIP archive for multi-page PDFs).',
     ],
@@ -497,14 +497,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'PDF to PNG Converter – Free Lossless PDF to Image',
     seoTitle: 'PDF to PNG Free Online Converter | PDFToolsFree',
     metaDescription:
-      'Convert PDF pages to lossless PNG images free online. Sharp text and graphics up to 200 MB with PDFToolsFree.',
+      'Convert PDF pages to lossless PNG images free online. Sharp text and graphics up to 50 MB with PDFToolsFree.',
     keywords: ['pdf to png', 'free pdf converter', 'pdf to image', 'compress pdf online', 'merge pdf free'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'PNG / ZIP',
     howToSteps: [
-      'Upload your PDF document up to 200 MB.',
+      'Upload your PDF document up to 50 MB.',
       'Click Convert to PNG to export crisp lossless page renders.',
       'Download your PNG file or ZIP bundle.',
     ],
@@ -532,14 +532,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'PDF to Text Converter – Free Online PDF Text Extractor',
     seoTitle: 'PDF to Text Free Online Extractor (TXT) | PDFToolsFree',
     metaDescription:
-      'Extract plain text from PDF files free online. Convert multi-page PDFs into clean TXT documents up to 200 MB.',
+      'Extract plain text from PDF files free online. Convert multi-page PDFs into clean TXT documents up to 50 MB.',
     keywords: ['pdf to text', 'pdf to txt', 'free pdf converter', 'pdf to word free', 'merge pdf free'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'TXT',
     howToSteps: [
-      'Upload the PDF document you want to extract text from (up to 200 MB).',
+      'Upload the PDF document you want to extract text from (up to 50 MB).',
       'Click Convert to Text to pull readable text across all pages.',
       'Download the clean .txt file or copy text directly.',
     ],
@@ -550,7 +550,7 @@ export const TOOLS: ToolDefinition[] = [
       },
       {
         question: 'Can I extract text from large books or manuals?',
-        answer: 'Yes, files up to 200 MB are supported directly inside your browser.',
+        answer: 'Yes, files up to 50 MB are supported directly inside your browser.',
       },
       {
         question: 'Is there an editable Word option too?',
@@ -569,14 +569,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Merge PDF Free – Combine PDF Files Online',
     seoTitle: 'Merge PDF Free Online – Combine PDFs | PDFToolsFree',
     metaDescription:
-      'Merge PDF free online in seconds. Combine unlimited PDF documents up to 200 MB into one file with PDFToolsFree.',
+      'Merge PDF free online in seconds. Combine unlimited PDF documents up to 50 MB into one file with PDFToolsFree.',
     keywords: ['merge pdf free', 'combine pdf', 'free pdf converter', 'compress pdf online', 'pdf to word free'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: true,
     outputLabel: 'Merged PDF',
     howToSteps: [
-      'Upload two or more PDF files (up to 200 MB total) and arrange their order.',
+      'Upload two or more PDF files (up to 50 MB total) and arrange their order.',
       'Click Merge PDF to join every page seamlessly.',
       'Download your single combined PDF file immediately.',
     ],
@@ -591,7 +591,7 @@ export const TOOLS: ToolDefinition[] = [
       },
       {
         question: 'How many PDFs can I combine at once?',
-        answer: 'Combine as many PDF files as you need within the generous 200 MB upload limit.',
+        answer: 'Combine as many PDF files as you need within the generous 50 MB upload limit.',
       },
     ],
   },
@@ -604,14 +604,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Split PDF Online – Free PDF Page Splitter',
     seoTitle: 'Split PDF Free Online – Extract PDF Pages | PDFToolsFree',
     metaDescription:
-      'Split PDF files online for free. Extract custom page ranges or separate every page into individual PDFs up to 200 MB.',
+      'Split PDF files online for free. Extract custom page ranges or separate every page into individual PDFs up to 50 MB.',
     keywords: ['split pdf', 'extract pdf pages', 'merge pdf free', 'free pdf converter', 'compress pdf online'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'PDF / ZIP',
     howToSteps: [
-      'Upload a PDF document up to 200 MB.',
+      'Upload a PDF document up to 50 MB.',
       'Enter specific page ranges (e.g., 1-3, 5) or choose Split All Pages.',
       'Download the extracted PDF or ZIP archive of split pages.',
     ],
@@ -639,14 +639,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Compress PDF Online – Free PDF Size Reducer',
     seoTitle: 'Compress PDF Online Free – Reduce PDF Size | PDFToolsFree',
     metaDescription:
-      'Compress PDF online free without losing readability. Reduce large PDF files up to 200 MB for email and web with PDFToolsFree.',
+      'Compress PDF online free without losing readability. Reduce large PDF files up to 50 MB for email and web with PDFToolsFree.',
     keywords: ['compress pdf online', 'reduce pdf size', 'free pdf converter', 'merge pdf free', 'pdf to word free'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'Compressed PDF',
     howToSteps: [
-      'Upload your oversized PDF file up to 200 MB.',
+      'Upload your oversized PDF file up to 50 MB.',
       'Choose a compression level (Recommended, Strong, or Light) and click Compress PDF.',
       'Compare the before/after size reduction and download your smaller PDF.',
     ],
@@ -661,7 +661,7 @@ export const TOOLS: ToolDefinition[] = [
       },
       {
         question: 'Is Compress PDF online completely free?',
-        answer: 'Yes, compress PDFs up to 200 MB free with zero watermarks.',
+        answer: 'Yes, compress PDFs up to 50 MB free with zero watermarks.',
       },
     ],
   },
@@ -674,14 +674,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Rotate PDF Online – Free Permanent PDF Rotator',
     seoTitle: 'Rotate PDF Free Online – Fix Page Orientation | PDFToolsFree',
     metaDescription:
-      'Rotate PDF pages 90°, 180°, or 270° permanently online for free. Fix scanned documents up to 200 MB with PDFToolsFree.',
+      'Rotate PDF pages 90°, 180°, or 270° permanently online for free. Fix scanned documents up to 50 MB with PDFToolsFree.',
     keywords: ['rotate pdf', 'rotate pdf pages', 'free pdf converter', 'compress pdf online', 'merge pdf free'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'Rotated PDF',
     howToSteps: [
-      'Upload the PDF whose orientation needs fixing (up to 200 MB).',
+      'Upload the PDF whose orientation needs fixing (up to 50 MB).',
       'Select 90° Clockwise, 180°, or 270° Counter-Clockwise rotation.',
       'Click Rotate PDF and download the permanently corrected file.',
     ],
@@ -709,14 +709,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Delete Pages from PDF – Free Online Page Remover',
     seoTitle: 'Delete PDF Pages Free Online | PDFToolsFree',
     metaDescription:
-      'Delete unwanted pages from PDF files free online. Remove blank or extra pages up to 200 MB quickly on PDFToolsFree.',
+      'Delete unwanted pages from PDF files free online. Remove blank or extra pages up to 50 MB quickly on PDFToolsFree.',
     keywords: ['delete pdf pages', 'remove pages from pdf', 'free pdf converter', 'merge pdf free', 'compress pdf online'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'Edited PDF',
     howToSteps: [
-      'Upload your PDF document up to 200 MB.',
+      'Upload your PDF document up to 50 MB.',
       'Enter the page numbers or ranges you want to delete (e.g., 2, 4-6).',
       'Click Delete Pages and download your cleaned PDF.',
     ],
@@ -744,14 +744,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Unlock PDF Free – Remove PDF Password Online',
     seoTitle: 'Unlock PDF Free Online – Remove PDF Password | PDFToolsFree',
     metaDescription:
-      'Unlock password-protected PDF files free online. Remove open passwords you own up to 200 MB securely on PDFToolsFree.',
+      'Unlock password-protected PDF files free online. Remove open passwords you own up to 50 MB securely on PDFToolsFree.',
     keywords: ['unlock pdf', 'remove pdf password', 'free pdf converter', 'compress pdf online', 'merge pdf free'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'Unlocked PDF',
     howToSteps: [
-      'Upload your password-protected PDF file up to 200 MB.',
+      'Upload your password-protected PDF file up to 50 MB.',
       'Enter the PDF password so your browser can decrypt the pages locally.',
       'Click Unlock PDF to generate an unrestricted copy.',
     ],
@@ -779,14 +779,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Protect PDF Online – Free PDF Password Encryption',
     seoTitle: 'Protect PDF Free Online – Add Password to PDF | PDFToolsFree',
     metaDescription:
-      'Password-protect PDF files free online. Encrypt sensitive documents up to 200 MB directly in your browser on PDFToolsFree.',
+      'Password-protect PDF files free online. Encrypt sensitive documents up to 50 MB directly in your browser on PDFToolsFree.',
     keywords: ['protect pdf', 'password protect pdf', 'encrypt pdf', 'free pdf converter', 'merge pdf free'],
     acceptAttr: '.pdf,application/pdf',
     acceptedLabels: ['PDF'],
     multiple: false,
     outputLabel: 'Protected PDF',
     howToSteps: [
-      'Upload the PDF document you want to secure (up to 200 MB).',
+      'Upload the PDF document you want to secure (up to 50 MB).',
       'Enter a strong password to require before opening the PDF.',
       'Click Protect PDF and download your encrypted PDF.',
     ],
@@ -816,21 +816,21 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Compress Image Online – Free JPG, PNG & WebP Optimizer',
     seoTitle: 'Compress Image Free Online (JPG, PNG, WebP) | PDFToolsFree',
     metaDescription:
-      'Compress JPG, PNG, and WebP images free online up to 200 MB. Fast client-side photo optimization with PDFToolsFree.',
+      'Compress JPG, PNG, and WebP images free online up to 50 MB. Fast client-side photo optimization with PDFToolsFree.',
     keywords: ['compress image', 'image compressor', 'compress pdf online', 'free pdf converter', 'merge pdf free'],
     acceptAttr: '.jpg,.jpeg,.png,.webp,image/*',
     acceptedLabels: ['JPG', 'PNG', 'WEBP'],
     multiple: false,
     outputLabel: 'Compressed Image',
     howToSteps: [
-      'Upload a JPG, PNG, or WebP image up to 200 MB.',
+      'Upload a JPG, PNG, or WebP image up to 50 MB.',
       'Adjust the quality slider (e.g., 75% for optimal balance).',
       'Click Compress Image and download your lightweight photo.',
     ],
     faqs: [
       {
         question: 'Which image formats can I compress?',
-        answer: 'JPG, JPEG, PNG, and WebP images are all supported up to 200 MB.',
+        answer: 'JPG, JPEG, PNG, and WebP images are all supported up to 50 MB.',
       },
       {
         question: 'Can I see how much file size was saved?',
@@ -851,14 +851,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'Resize Image Online – Free Pixel & Aspect Ratio Resizer',
     seoTitle: 'Resize Image Free Online by Pixels | PDFToolsFree',
     metaDescription:
-      'Resize JPG, PNG, and WebP images free online by exact width and height. Fast browser resizing up to 200 MB at PDFToolsFree.',
+      'Resize JPG, PNG, and WebP images free online by exact width and height. Fast browser resizing up to 50 MB at PDFToolsFree.',
     keywords: ['resize image', 'image resizer', 'free pdf converter', 'compress pdf online', 'jpg to png'],
     acceptAttr: '.jpg,.jpeg,.png,.webp,image/*',
     acceptedLabels: ['JPG', 'PNG', 'WEBP'],
     multiple: false,
     outputLabel: 'Resized Image',
     howToSteps: [
-      'Upload your image up to 200 MB to inspect its original dimensions.',
+      'Upload your image up to 50 MB to inspect its original dimensions.',
       'Enter a new pixel width or height (aspect ratio lock enabled by default).',
       'Click Resize Image and download the perfectly sized file.',
     ],
@@ -886,14 +886,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'PNG to JPG Converter – Free Online Image Converter',
     seoTitle: 'PNG to JPG Free Online Converter | PDFToolsFree',
     metaDescription:
-      'Convert PNG to JPG free online in one click. Turn large screenshots into fast JPG photos up to 200 MB on PDFToolsFree.',
+      'Convert PNG to JPG free online in one click. Turn large screenshots into fast JPG photos up to 50 MB on PDFToolsFree.',
     keywords: ['png to jpg', 'convert png to jpeg', 'free pdf converter', 'compress pdf online', 'jpg to png'],
     acceptAttr: '.png,image/png',
     acceptedLabels: ['PNG'],
     multiple: false,
     outputLabel: 'JPG',
     howToSteps: [
-      'Upload your PNG image up to 200 MB.',
+      'Upload your PNG image up to 50 MB.',
       'Click Convert to JPG to flatten transparency onto a clean white background.',
       'Download your smaller, share-ready JPG file.',
     ],
@@ -921,14 +921,14 @@ export const TOOLS: ToolDefinition[] = [
     h1: 'JPG to PNG Converter – Free Online Lossless Converter',
     seoTitle: 'JPG to PNG Free Online Converter | PDFToolsFree',
     metaDescription:
-      'Convert JPG and JPEG photos to lossless PNG free online. Fast browser conversion up to 200 MB with PDFToolsFree.',
+      'Convert JPG and JPEG photos to lossless PNG free online. Fast browser conversion up to 50 MB with PDFToolsFree.',
     keywords: ['jpg to png', 'jpeg to png', 'free pdf converter', 'compress pdf online', 'merge pdf free'],
     acceptAttr: '.jpg,.jpeg,image/jpeg',
     acceptedLabels: ['JPG', 'JPEG'],
     multiple: false,
     outputLabel: 'PNG',
     howToSteps: [
-      'Select your JPG or JPEG photo up to 200 MB.',
+      'Select your JPG or JPEG photo up to 50 MB.',
       'Click Convert to PNG to re-encode into lossless PNG format.',
       'Download your crisp PNG image immediately.',
     ],
@@ -939,7 +939,7 @@ export const TOOLS: ToolDefinition[] = [
       },
       {
         question: 'Is JPG to PNG fast for large camera photos?',
-        answer: 'Yes, our browser engine handles high-resolution photos up to 200 MB smoothly.',
+        answer: 'Yes, our browser engine handles high-resolution photos up to 50 MB smoothly.',
       },
       {
         question: 'Is there any sign-up required?',

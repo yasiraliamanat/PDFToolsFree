@@ -20,7 +20,7 @@ export const LEGAL_SEO_META: Record<
   'about-us': {
     title: 'About Us | PDFToolsFree – Free Online PDF & Image Toolkit',
     description:
-      'Learn about PDFToolsFree, our mission to provide fast, private, and free PDF converter tools up to 200 MB for users in the USA and worldwide.',
+      'Learn about PDFToolsFree, our mission to provide fast, private, and free PDF converter tools up to 50 MB for users in the USA and worldwide.',
     h1: 'About PDFToolsFree',
   },
   'contact-us': {
@@ -107,7 +107,7 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
               <strong>PDFToolsFree</strong> was built with a straightforward mission: give students, small business owners, remote teams, and everyday users in the United States and around the globe instant access to 25 essential PDF and image tools without paywalls, forced subscriptions, or intrusive watermarks.
             </p>
             <h2 className="text-lg font-bold text-slate-900 pt-2">
-              Fast Browser-First Architecture (Up to 200 MB)
+              Fast Browser-First Architecture (Up to 50 MB)
             </h2>
             <p>
               Unlike legacy conversion websites that queue your private documents on slow remote servers, PDFToolsFree runs conversion engines directly inside your web browser. Whether you need to convert PDF to Word free, merge PDF free for a mortgage application, or compress PDF online for an email attachment, your files stay under your direct control.
@@ -213,7 +213,7 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
               1. Local File Processing & Zero File Retention
             </h2>
             <p>
-              All 25 document and image tools on PDFToolsFree execute directly inside your browser using client-side memory. Uploaded files (up to 200 MB) are never permanently stored, sold, indexed, or shared with third parties. Closing or refreshing your browser tab clears all active file buffers immediately.
+              All 25 document and image tools on PDFToolsFree execute directly inside your browser using client-side memory. Uploaded files (up to 50 MB) are never permanently stored, sold, indexed, or shared with third parties. Closing or refreshing your browser tab clears all active file buffers immediately.
             </p>
             <h2 className="text-lg font-bold text-slate-900 pt-2">
               2. Google AdSense & DoubleClick DART Cookies
@@ -245,7 +245,7 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
               1. Acceptable Use & File Limits
             </h2>
             <p>
-              You may use our free PDF converter, editing utilities, and image tools for personal, educational, and commercial workflows. Each upload session supports files up to 200 MB. You must only process files for which you hold legal ownership or authorization, and you may not use the Unlock PDF tool on unauthorized copyrighted materials.
+              You may use our free PDF converter, editing utilities, and image tools for personal, educational, and commercial workflows. Each upload session supports files up to 50 MB. You must only process files for which you hold legal ownership or authorization, and you may not use the Unlock PDF tool on unauthorized copyrighted materials.
             </p>
             <h2 className="text-lg font-bold text-slate-900 pt-2">
               2. Intellectual Property

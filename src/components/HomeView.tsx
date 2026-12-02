@@ -113,7 +113,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ t, onNavigate }) => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">{t.allTools}</h2>
             <p className="text-sm text-slate-500">
-              Select any converter or editor below to upload files up to 200 MB.
+              Select any converter or editor below to upload files up to 50 MB.
             </p>
           </div>
 
@@ -196,10 +196,10 @@ export const HomeView: React.FC<HomeViewProps> = ({ t, onNavigate }) => {
             <div className="rounded-xl border border-slate-200 bg-white p-6">
               <Zap className="w-6 h-6 text-blue-600 mb-3" aria-hidden="true" />
               <h3 className="text-base font-bold text-slate-900 mb-1.5">
-                Supports Files Up to 200 MB
+                Supports Files Up to 50 MB
               </h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Handle multi-page scanned manuals, large Excel spreadsheets, and high-resolution photo bundles up to 200 MB directly in your browser.
+                Handle multi-page scanned manuals, large Excel spreadsheets, and high-resolution photo bundles up to 50 MB directly in your browser.
               </p>
             </div>
 

@@ -326,7 +326,7 @@ export const ToolWorkspace: React.FC<ToolWorkspaceProps> = ({ tool, t, onNavigat
                   {detectedPdfPages !== null ? ` · ${detectedPdfPages} pages detected` : ''}
                 </span>
                 <span className="tabular-nums">
-                  Total: {formatBytes(files.reduce((s, f) => s + f.size, 0))} / 200 MB
+                  Total: {formatBytes(files.reduce((s, f) => s + f.size, 0))} / 50 MB
                 </span>
               </div>
 
@@ -638,7 +638,14 @@ export const ToolWorkspace: React.FC<ToolWorkspaceProps> = ({ tool, t, onNavigat
                 </span>
                 <span className="font-mono tabular-nums">{progress}%</span>
               </div>
-              <div className="w-full h-2.5 rounded-full bg-slate-100 overflow-hidden">
+              <div
+                role="progressbar"
+                aria-valuenow={progress}
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-label={progressText}
+                className="w-full h-2.5 rounded-full bg-slate-100 overflow-hidden"
+              >
                 <div
                   className="h-full bg-blue-600 transition-all duration-200"
                   style={{ width: `${progress}%` }}
