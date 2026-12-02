@@ -15,13 +15,11 @@ import {
 } from 'lucide-react';
 import { TOOLS, type ToolDefinition } from '../data/tools';
 import type { UiTranslation } from '../data/translations';
-import {
-  runToolConversion,
-  type ConversionOptions,
-  type ConversionResult,
+import type {
+  ConversionOptions,
+  ConversionResult,
 } from '../utils/converters';
 import { formatBytes, MAX_FILE_SIZE_BYTES } from '../utils/formatBytes';
-import { getPdfPageCount } from '../utils/pdfWorker';
 import { ToolIcon } from './ToolIcon';
 
 interface ToolWorkspaceProps {
@@ -92,6 +90,7 @@ export const ToolWorkspace: React.FC<ToolWorkspaceProps> = ({ tool, t, onNavigat
       tool.id !== 'unlock-pdf'
     ) {
       try {
+        const { getPdfPageCount } = await import('../utils/pdfWorker');
         const count = await getPdfPageCount(primary);
         setDetectedPdfPages(count);
       } catch {
@@ -187,6 +186,7 @@ export const ToolWorkspace: React.FC<ToolWorkspaceProps> = ({ tool, t, onNavigat
     };
 
     try {
+      const { runToolConversion } = await import('../utils/converters');
       const res = await runToolConversion(tool.id, files, options, (pct, msg) => {
         setProgress(pct);
         setProgressText(msg);
